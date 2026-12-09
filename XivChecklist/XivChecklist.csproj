@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.1.0.0</Version>
+    <Author>Kain</Author>
+    <Name>XIV Checklist</Name>
+    <Punchline>Per-character checklist with daily or weekly resets.</Punchline>
+    <Description>A simple in-game checklist. Each character has its own list.
+Entries can reset automatically at the daily reset (15:00 UTC), the weekly reset (Tuesday 08:00 UTC), or never.</Description>
+    <Tags>checklist;todo;notes</Tags>
+  </PropertyGroup>
+</Project>
